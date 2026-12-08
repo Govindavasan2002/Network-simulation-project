@@ -1,0 +1,17 @@
+Router IP : 192.168.1.1
+
+PC Zero : IP 192.168.1.10
+Gateway : 192.168.1.1
+
+PC One : IP 192.168.1.11
+Gateway : 192.168.1.1
+
+PC Two : IP 192.168.1.12
+Gateway : 192.168.1.1
+
+Printer : IP 192.168.1.20
+Gateway 192.168.1.1
+
+this project demonstrates a basic local area newtwork setup using Cisco Packet Tracer.
+It includes a router, a switch, three PCs, and a Printer.
+All devices are cofigured with static IP addresses
